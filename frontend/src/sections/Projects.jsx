@@ -12,6 +12,7 @@ import Greenden from "../assets/projects/Greenden.png";
 import Nostra from "../assets/projects/Nostra.png";
 import Udemy from "../assets/projects/Udemy.png";
 import Tripadvisor from "../assets/projects/Tripadvisor.png";
+import Flipkart from "../assets/projects/Flipkart.png";
 
 const projects = [
   {
@@ -75,6 +76,22 @@ const projects = [
     technologies: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript"],
     github: "https://github.com/Karthikthangadurai/Developer-Skills-Tracker",
     demo: "https://karthikthangadurai.github.io/Developer-Skills-Tracker/",
+    featured: false,
+  },
+   {
+    title: "Flipkart - Online Shopping Website",
+    category: "Frontend Development",
+    description: "Developed a responsive e-commerce web application replicating Flipkart's core features, including product listings, cart management, and navigation using React.js and modern frontend practices",
+    image: Flipkart,
+    imageAlt: "Flipkart - Online Shopping Website",
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "React Router",
+    ],
+    github: "https://github.com/Karthikthangadurai/flipkartclone-react",
+    demo: "https://flipkartclone-react-k9b6.vercel.app/",
     featured: false,
   },
   {
