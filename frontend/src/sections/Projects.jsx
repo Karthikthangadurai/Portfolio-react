@@ -1,47 +1,178 @@
-
+import { useState } from "react";
 import { ExternalLink, FolderCode } from "lucide-react";
-import{SiGithub} from "react-icons/si";
+import { SiGithub } from "react-icons/si";
+
+import TMDB from "../assets/projects/TMDB.png";
+import WeatherReport from "../assets/projects/WeatherReport.png";
+import Login from "../assets/projects/Login.png";
+import Portfolio from "../assets/projects/Portfolio.png";
+import SkillTracker from "../assets/projects/SkillTracker.png";
+import BulkMail from "../assets/projects/BulkMail.png";
+import Greenden from "../assets/projects/Greenden.png";
+import Nostra from "../assets/projects/Nostra.png";
+import Udemy from "../assets/projects/Udemy.png";
+import Tripadvisor from "../assets/projects/Tripadvisor.png";
 
 const projects = [
   {
-    title: "TMDB Movie Explorer",
-    category: "Frontend Application",
+    title: "Personal Portfolio Website",
+    category: "Frontend Development",
     description:
-      "A movie discovery application with movie search, popular titles, genre filtering, pagination, and a personal watchlist.",
-    image: "/projects/tmdb.png",
-    imageAlt: "TMDB Movie Explorer application screenshot",
-    technologies: ["React", "JavaScript", "Tailwind CSS", "API"],
-    github: "",
-    demo: "",
+      "A personal developer portfolio showcasing my technical skills, projects, education, and experience through a responsive and modern design.",
+    image: Portfolio,
+    imageAlt: "Personal developer portfolio website screenshot",
+    technologies: ["React.js", "Vite", "Tailwind CSS", "JavaScript"],
+    github: "https://github.com/Karthikthangadurai/Portfolio-react",
+    demo: "YOUR_LIVE_DEMO_LINK",
     featured: true,
+  },
+  {
+    title: "Full Stack Login Application",
+    category: "Full Stack Development",
+    description:
+      "A full-stack authentication application with a React frontend and Node.js backend, featuring user login, registration, navigation, and API integration.",
+    image: Login,
+    imageAlt: "Full Stack Login Application screenshot",
+    technologies: [
+      "React.js",
+      "Vite",
+      "React Router DOM",
+      "Axios",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+    ],
+    github: "https://github.com/Karthikthangadurai/Loginwebsite-react",
+    demo: "https://loginwebsite-react-frontend.onrender.com/",
+    featured: false,
+  },
+  {
+    title: "BulkMail - Bulk Email Sender",
+    category: "MERN Stack Development",
+    description:
+      "A full-stack bulk email sender application that allows users to compose emails, upload Excel files containing multiple recipient addresses, and send bulk emails with real-time success and failure status.",
+    image: BulkMail,
+    imageAlt: "BulkMail Sender application screenshot",
+    technologies: [
+      "React.js",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+    ],
+    github: "https://github.com/Karthikthangadurai/Bulkmail-website",
+    demo: "https://bulkmail-website-frontend.onrender.com/",
+    featured: false,
+  },
+  {
+    title: "Developer Skill Tracker",
+    category: "Web Development",
+    description:
+      "A skill-tracking dashboard that helps developers organize technical skills, monitor learning progress, and manage their development goals.",
+    image: SkillTracker,
+    imageAlt: "Developer Skill Tracker dashboard screenshot",
+    technologies: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript"],
+    github: "https://github.com/Karthikthangadurai/Developer-Skills-Tracker",
+    demo: "https://karthikthangadurai.github.io/Developer-Skills-Tracker/",
+    featured: false,
+  },
+  {
+    title: "TMDB Movie Explorer",
+    category: "Frontend Development",
+    description:
+      "A movie discovery application that allows users to search movies, explore popular titles, filter by genre, and manage their personal watchlist using the TMDB API.",
+    image: TMDB,
+    imageAlt: "TMDB Movie Explorer movie discovery application",
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "TMDB API",
+      "React Router",
+    ],
+    github: "https://github.com/Karthikthangadurai/Moviewebsite-react",
+    demo: "https://moviewebsite-react.vercel.app/",
+    featured: false,
   },
   {
     title: "Weather Dashboard",
     category: "API Integration",
     description:
-      "A weather application that retrieves current weather information from an API and presents it through a clean, responsive interface.",
-    image: "/projects/weather.png",
-    imageAlt: "Weather Dashboard application screenshot",
-    technologies: ["React", "JavaScript", "REST API", "CSS"],
-    github: "",
-    demo: "",
+      "A responsive weather application that displays real-time weather updates, temperature, humidity, and wind speed using a weather API.",
+    image: WeatherReport,
+    imageAlt: "Weather Dashboard showing weather information",
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "REST API",
+      "Axios",
+    ],
+    github: "https://github.com/Karthikthangadurai/Weatherapp-react",
+    demo: "https://weatherapp-react-chi.vercel.app/",
     featured: false,
   },
   {
-    title: "TimeBank",
-    category: "Full-Stack Application",
+    title: "Greenden - Plant Store",
+    category: "Frontend Development",
     description:
-      "A community platform concept where people can exchange skills and help by contributing time. Designed as a full-stack learning project.",
-    image: "/projects/timebank.png",
-    imageAlt: "TimeBank application screenshot",
-    technologies: ["React", "Node.js", "Express", "MongoDB"],
-    github: "",
-    demo: "",
+      "A responsive plant shopping website featuring product listings, a clean layout, and an attractive user interface built with modern web technologies.",
+    image: Greenden,
+    imageAlt: "Greenden plant shopping website screenshot",
+    technologies: ["HTML5", "Tailwind CSS", "JavaScript"],
+    github: "https://github.com/Karthikthangadurai/Greenden-Tailwind",
+    demo: "https://karthikthangadurai.github.io/Greenden-Tailwind/",
+    featured: false,
+  },
+  {
+    title: "Nostra - Fashion Shopping Website",
+    category: "Frontend Development",
+    description:
+      "A modern fashion shopping website showcasing clothing collections, product sections, and a responsive interface with interactive features.",
+    image: Nostra,
+    imageAlt: "Nostra fashion shopping website screenshot",
+    technologies: ["HTML5", "CSS3", "JavaScript"],
+    github: "https://github.com/Karthikthangadurai/Nostra-Project",
+    demo: "https://karthikthangadurai.github.io/Nostra-Project/",
+    featured: false,
+  },
+  {
+    title: "Udemy - Online Learning Website",
+    category: "Frontend Development",
+    description:
+      "An online learning platform interface featuring course sections, navigation, and a user-friendly design inspired by modern e-learning websites.",
+    image: Udemy,
+    imageAlt: "Udemy online learning website screenshot",
+    technologies: ["HTML5", "CSS3", "JavaScript"],
+    github: "https://github.com/Karthikthangadurai/Udemy-Clone-Project",
+    demo: "https://karthikthangadurai.github.io/Udemy-Clone-Project/",
+    featured: false,
+  },
+  {
+    title: "Tripadvisor - Travel Website",
+    category: "Frontend Development",
+    description:
+      "A travel-inspired website featuring destination highlights, travel information, and an organized interface built with HTML and CSS.",
+    image: Tripadvisor,
+    imageAlt: "Tripadvisor travel website screenshot",
+    technologies: ["HTML5", "CSS3"],
+    github: "https://github.com/Karthikthangadurai/Tripadvisor-project",
+    demo: "https://karthikthangadurai.github.io/Tripadvisor-project/",
     featured: false,
   },
 ];
 
+// Project Card Component
 function ProjectCard({ project }) {
+  const [showAllSkills, setShowAllSkills] = useState(false);
+
+  const visibleSkills = showAllSkills
+    ? project.technologies
+    : project.technologies.slice(0, 3);
+
+  const remainingSkills = project.technologies.length - 3;
+
   return (
     <article className="group overflow-hidden rounded-2xl border border-white/10 bg-[#0b1224] transition duration-300 hover:-translate-y-2 hover:border-blue-400/40 hover:shadow-[0_20px_50px_rgba(37,99,235,0.12)]">
 
@@ -89,9 +220,9 @@ function ProjectCard({ project }) {
           {project.description}
         </p>
 
-        {/* Technology badges */}
-        <div className="mt-5 flex flex-wrap gap-2">
-          {project.technologies.map((technology) => (
+        {/* Technology badges - Show only 3 initially */}
+        <div className="mt-5 flex flex-wrap items-center gap-2">
+          {visibleSkills.map((technology) => (
             <span
               key={technology}
               className="rounded-lg border border-white/10 bg-white/4 px-2.5 py-1.5 text-xs text-slate-300 transition hover:border-blue-400/30 hover:text-blue-300"
@@ -99,6 +230,18 @@ function ProjectCard({ project }) {
               {technology}
             </span>
           ))}
+
+          {remainingSkills > 0 && (
+            <button
+              type="button"
+              onClick={() =>
+                setShowAllSkills((previous) => !previous)
+              }
+              className="rounded-lg border border-blue-400/30 bg-blue-500/10 px-2.5 py-1.5 text-xs font-semibold text-blue-300 transition hover:bg-blue-500/20"
+            >
+              {showAllSkills ? "Show Less" : `+${remainingSkills} More`}
+            </button>
+          )}
         </div>
 
         {/* Project links */}
@@ -116,17 +259,18 @@ function ProjectCard({ project }) {
             </a>
           )}
 
-          {project.demo && (
-            <a
-              href={project.demo}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 transition hover:text-cyan-300"
-            >
-              Live Demo
-              <ExternalLink size={15} />
-            </a>
-          )}
+          {project.demo &&
+            project.demo !== "YOUR_LIVE_DEMO_LINK" && (
+              <a
+                href={project.demo}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 transition hover:text-cyan-300"
+              >
+                Live Demo
+                <ExternalLink size={15} />
+              </a>
+            )}
 
           {!project.github && !project.demo && (
             <span className="text-xs text-slate-500">
@@ -139,7 +283,14 @@ function ProjectCard({ project }) {
   );
 }
 
+// Main Projects Component
 export default function Projects() {
+  const [showAllProjects, setShowAllProjects] = useState(false);
+
+  const visibleProjects = showAllProjects
+    ? projects
+    : projects.slice(0, 3);
+
   return (
     <section
       id="projects"
@@ -152,6 +303,7 @@ export default function Projects() {
       />
 
       <div className="relative mx-auto max-w-7xl">
+
         {/* Section heading */}
         <div className="mb-14 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl">
@@ -177,10 +329,38 @@ export default function Projects() {
 
         {/* Responsive project grid */}
         <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
-          {projects.map((project) => (
-            <ProjectCard key={project.title} project={project} />
+          {visibleProjects.map((project) => (
+            <ProjectCard
+              key={project.title}
+              project={project}
+            />
           ))}
         </div>
+
+        {/* Show More / Show Less Projects */}
+        {projects.length > 3 && (
+          <div className="mt-12 flex justify-center">
+            <button
+              type="button"
+              onClick={() =>
+                setShowAllProjects((previous) => !previous)
+              }
+              className="group inline-flex items-center gap-2 rounded-xl border border-blue-400/30 bg-blue-500/10 px-8 py-3 text-sm font-semibold text-blue-300 transition duration-300 hover:border-blue-400 hover:bg-blue-500 hover:text-white"
+            >
+              {showAllProjects ? "Show Less" : "Show More"}
+
+              <ExternalLink
+                size={16}
+                className={`transition-transform duration-300 ${
+                  showAllProjects
+                    ? "rotate-180"
+                    : "group-hover:translate-x-1"
+                }`}
+              />
+            </button>
+          </div>
+        )}
+
       </div>
     </section>
   );

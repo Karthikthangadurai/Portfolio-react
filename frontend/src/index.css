@@ -63,6 +63,7 @@ body {
 }
 
 
+/* One-by-One Circular Skills Animation */
 .skill-orbit-item {
   position: absolute;
   top: 50%;
@@ -80,12 +81,42 @@ body {
   transform: translate(-50%, -50%);
 }
 
+/* Mobile screens */
 @keyframes skill-orbit {
   from {
-    transform: rotate(0deg) translateX(180px);
+    transform: rotate(0deg) translateX(150px);
   }
-
   to {
-    transform: rotate(360deg) translateX(180px);
+    transform: rotate(360deg) translateX(150px);
+  }
+}
+
+/* Tablet */
+@media (min-width: 640px) {
+  @keyframes skill-orbit {
+    from {
+      transform: rotate(0deg) translateX(180px);
+    }
+    to {
+      transform: rotate(360deg) translateX(180px);
+    }
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  @keyframes skill-orbit {
+    from {
+      transform: rotate(0deg) translateX(180px);
+    }
+    to {
+      transform: rotate(360deg) translateX(180px);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-orbit-item {
+    animation: none;
   }
 }

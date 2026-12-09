@@ -170,7 +170,7 @@ export default function Hero() {
       }}
     >
       <div
-        className={`flex h-6.75 w-16.25 items-center justify-center rounded-md border bg-[#101a30] px-1 text-center text-[12px] font-bold shadow-[0_0_20px_rgba(59,130,246,0.25)] ${skill.color}`}
+        className={`flex h-7 w-16 items-center justify-center rounded-md border bg-[#101a30] px-1 text-center text-[11px] font-bold shadow-[0_0_20px_rgba(59,130,246,0.25)] ${skill.color}`}
       >
         {skill.name}
       </div>
