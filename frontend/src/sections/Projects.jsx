@@ -23,7 +23,7 @@ const projects = [
     imageAlt: "Personal developer portfolio website screenshot",
     technologies: ["React.js", "Vite", "Tailwind CSS", "JavaScript"],
     github: "https://github.com/Karthikthangadurai/Portfolio-react",
-    demo: "YOUR_LIVE_DEMO_LINK",
+    demo: "https://portfolio-react-delta-sandy.vercel.app/",
     featured: true,
   },
   {
