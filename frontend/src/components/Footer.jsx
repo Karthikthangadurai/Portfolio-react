@@ -140,7 +140,7 @@ export default function Footer() {
           <p className="flex items-center gap-1.5 text-xs text-slate-500">
             Built with
             <Heart size={13} className="fill-blue-400 text-blue-400" />
-            using React & Tailwind CSS
+            using React.js + Vite & Tailwind CSS
           </p>
 
           <a
