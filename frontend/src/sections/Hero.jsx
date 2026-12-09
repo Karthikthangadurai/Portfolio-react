@@ -15,7 +15,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative isolate flex min-h-[calc(100vh-73px)] items-center overflow-hidden bg-[#070b18] px-5 py-20 sm:px-8 lg:px-12"
+      className="relative isolate flex min-h-[calc(100vh-73px)] items-center overflow-hidden bg-transparent px-5 py-20 sm:px-8 lg:px-12"
     >
       {/* Background glow */}
       <div

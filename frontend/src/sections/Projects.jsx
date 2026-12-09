@@ -174,7 +174,7 @@ function ProjectCard({ project }) {
   const remainingSkills = project.technologies.length - 3;
 
   return (
-    <article className="group overflow-hidden rounded-2xl border border-white/10 bg-[#0b1224] transition duration-300 hover:-translate-y-2 hover:border-blue-400/40 hover:shadow-[0_20px_50px_rgba(37,99,235,0.12)]">
+    <article className="group overflow-hidden rounded-2xl border border-white/10 bg-transparent transition duration-300 hover:-translate-y-2 hover:border-blue-400/40 hover:shadow-[0_20px_50px_rgba(37,99,235,0.12)]">
 
       {/* Project screenshot */}
       <div className="relative aspect-16/10 overflow-hidden bg-[#101a30]">
@@ -294,7 +294,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden bg-[#090e1d] px-5 py-24 sm:px-8 lg:px-12"
+      className="relative overflow-hidden bg-transparent px-5 py-24 sm:px-8 lg:px-12"
     >
       {/* Background glow */}
       <div

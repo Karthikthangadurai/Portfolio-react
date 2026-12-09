@@ -18,6 +18,8 @@ import {
   SiGit,
   SiGithub,
   SiVite,
+  SiVercel,
+  SiRender,
   SiCursor,
 } from "react-icons/si";
 
@@ -34,7 +36,8 @@ const skillGroups = [
       { name: "HTML5", icon: SiHtml5, color: "#E34F26" },
       { name: "CSS3", icon: FaCss3Alt, color: "#1572B6" },
       { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
-      { name: "React", icon: SiReact, color: "#61DAFB" },
+      { name: "React.js", icon: SiReact, color: "#61DAFB" },
+      { name: "Vite", icon: SiVite, color: "#A78BFA" },
       { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
     ],
   },
@@ -58,19 +61,20 @@ const skillGroups = [
     ],
   },
   {
-    title: "Tools",
+    title: "Deployment & Tools",
     subtitle: "Development workflow",
     icon: Wrench,
     skills: [
       { name: "Git", icon: SiGit, color: "#F05032" },
       { name: "GitHub", icon: SiGithub, color: "#F8FAFC" },
-      { name: "Vite", icon: SiVite, color: "#A78BFA" },
+      { name: "Vercel", icon: SiVercel, color: "#FFFFFF" },
+      { name: "Render", icon: SiRender , color: "#FFFFFF" },
       {
         name: "VS Code",
         icon: VscVscode,
         color: "#007ACC",
       },
-      { name: "Cursor", icon: SiCursor, color: "" },
+      { name: "Cursor", icon: SiCursor, color: "#FFFFFF" },
     ],
   },
 ];
@@ -79,7 +83,7 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="relative overflow-hidden bg-[#070b18] px-5 py-24 sm:px-8 lg:px-12"
+      className="relative overflow-hidden bg-transparent px-5 py-24 sm:px-8 lg:px-12"
     >
       {/* Background decoration */}
       <div
