@@ -137,11 +137,12 @@ body {
   position: absolute;
   display: block;
   border-radius: 50%;
-  background: #38bdf8;
+  background: #ffd700;
   box-shadow:
-    0 0 5px #38bdf8,
-    0 0 12px #0ea5e9,
-    0 0 20px #2563eb;
+    0 0 5px #ffd700,
+    0 0 12px #ffb700,
+    0 0 20px #ff8c00,
+    0 0 30px rgba(255, 215, 0, 0.6);
   opacity: 0;
   animation: sparkMove 5s infinite ease-in-out;
 }
