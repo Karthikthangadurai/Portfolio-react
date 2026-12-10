@@ -50,7 +50,7 @@ export default function Navbar() {
 
         {/* Desktop CV button */}
         <a
-          href="../assets/Karthik resume.pdf"
+          href="./src/assets/Karthik Resume.pdf"
           download
           className="hidden items-center gap-2 rounded-full border border-blue-400/40 bg-blue-500/10 px-5 py-2.5 text-sm font-medium text-blue-300 transition duration-300 hover:border-blue-400 hover:bg-blue-500 hover:text-white hover:shadow-[0_0_25px_rgba(59,130,246,0.3)] md:inline-flex"
         >
@@ -90,7 +90,7 @@ export default function Navbar() {
             ))}
 
             <a
-              href="../assets/Karthik resume.pdf"
+              href="./src/assets/Karthik Resume.pdf"
               download
               onClick={closeMenu}
               className="mt-3 flex items-center justify-center gap-2 rounded-xl bg-blue-500 px-4 py-3 text-sm font-semibold text-white transition hover:bg-blue-400"
