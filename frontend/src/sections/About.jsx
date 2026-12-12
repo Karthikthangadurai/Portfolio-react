@@ -87,7 +87,7 @@ export default function About() {
             <div className="mt-5 space-y-4 leading-8 text-slate-400">
 
               <p>
-                Hi, I'm Karthik, a Junior Frontend Developer
+                Hi, I'm Karthik, a Frontend Developer
                 passionate about building responsive, user-friendly,
                 and interactive web applications using React.js,
                 JavaScript, and modern web technologies.
@@ -114,7 +114,7 @@ export default function About() {
               <p>
                 Currently, I'm expanding my knowledge of the MERN
                 Stack, including Node.js, Express.js, and MongoDB.
-                I'm looking for an opportunity as a Junior Frontend
+                I'm looking for an opportunity as a Frontend
                 Developer where I can contribute my skills, learn
                 from experienced developers, and grow as a software
                 professional.
