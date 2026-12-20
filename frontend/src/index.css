@@ -62,6 +62,17 @@ body {
   }
 }
 
+.typing-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
 
 /* One-by-One Circular Skills Animation */
 .skill-orbit-item {
@@ -164,5 +175,68 @@ body {
   100% {
     transform: translate(45px, -120px) scale(1.5);
     opacity: 0;
+  }
+}
+
+
+
+/* Custom Animated Cursor */
+
+@media (pointer: fine) {
+  .custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+  }
+
+  .cursor-glow {
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    top: -21px;
+    left: -21px;
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    border-radius: 50%;
+    background: rgba(56, 189, 248, 0.08);
+    box-shadow:
+      0 0 15px rgba(56, 189, 248, 0.3),
+      0 0 30px rgba(37, 99, 235, 0.2);
+    transition:
+      width 0.25s ease,
+      height 0.25s ease,
+      top 0.25s ease,
+      left 0.25s ease,
+      background 0.25s ease;
+  }
+
+  .cursor-dot {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    top: -3.5px;
+    left: -3.5px;
+    border-radius: 50%;
+    background: #ffd700;
+    box-shadow:
+      0 0 8px #ffd700,
+      0 0 16px #ffb700;
+  }
+
+  .cursor-glow.cursor-hover {
+    width: 60px;
+    height: 60px;
+    top: -30px;
+    left: -30px;
+    background: rgba(255, 215, 0, 0.1);
+    border-color: rgba(255, 215, 0, 0.7);
+  }
+}
+
+@media (pointer: coarse) {
+  .custom-cursor {
+    display: none;
   }
 }

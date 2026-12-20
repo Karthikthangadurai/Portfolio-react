@@ -1,4 +1,4 @@
-
+import { useEffect, useState } from "react";
 import { ArrowDown, ArrowRight } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import karthikProfile from "../assets/karthik profile.jpg";
@@ -12,6 +12,36 @@ const jobTitles = [
 ];
 
 export default function Hero() {
+
+const [titleIndex, setTitleIndex] = useState(0);
+const [displayText, setDisplayText] = useState("");
+const [isDeleting, setIsDeleting] = useState(false);
+
+useEffect(() => {
+  const currentTitle = jobTitles[titleIndex];
+
+  let speed = isDeleting ? 50 : 100;
+
+  const timer = setTimeout(() => {
+    if (!isDeleting) {
+      setDisplayText(currentTitle.substring(0, displayText.length + 1));
+
+      if (displayText.length + 1 === currentTitle.length) {
+        setTimeout(() => setIsDeleting(true), 1200);
+      }
+    } else {
+      setDisplayText(currentTitle.substring(0, displayText.length - 1));
+
+      if (displayText.length === 1) {
+        setIsDeleting(false);
+        setTitleIndex((prev) => (prev + 1) % jobTitles.length);
+      }
+    }
+  }, speed);
+
+  return () => clearTimeout(timer);
+}, [displayText, isDeleting, titleIndex]);
+
   return (
     <section
       id="home"
@@ -53,20 +83,12 @@ export default function Hero() {
 
           {/* Animated job titles */}
           <div className="mt-4 flex flex-wrap items-center gap-2 text-2xl font-semibold leading-snug text-slate-300 sm:text-3xl">
-            <span>I am a</span>
+              <span>I am a</span>
 
-            <div className="h-[1.5em] overflow-hidden">
-              <div className="job-title-slider">
-                {jobTitles.map((title) => (
-                  <div
-                    key={title}
-                    className="flex h-[1.5em] items-center bg-linear-to-r from-blue-400 via-cyan-300 to-indigo-400 bg-clip-text text-transparent"
-                  >
-                    {title}
-                  </div>
-                ))}
-              </div>
-            </div>
+                <span className="bg-linear-to-r from-blue-400 via-cyan-300 to-indigo-400 bg-clip-text text-transparent">
+                    {displayText}
+                  <span className="typing-cursor text-cyan-300">|</span>
+                </span>
           </div>
 
           <p className="mt-6 max-w-xl text-base leading-8 text-slate-400 sm:text-lg">
